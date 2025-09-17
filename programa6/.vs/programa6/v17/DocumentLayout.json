@@ -3,6 +3,27 @@
   "WorkspaceRootPath": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa6\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa 10\\programa_10.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa 10\\programa 10.pyproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexmn3\\repasoexmn3.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexm2\\repasoexm2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexmn\\repasoexmn.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa8\\programa8.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa7\\programa7.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6D0A1790-EF85-4E3A-9E22-0168E95E263D}|programa6.pyproj|C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa6\\programa6.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{6D0A1790-EF85-4E3A-9E22-0168E95E263D}|programa6.pyproj|solutionrelative:programa6.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -20,7 +41,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -32,7 +53,98 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "programa_10.py",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa 10\\programa_10.py",
+              "RelativeDocumentMoniker": "..\\programa 10\\programa_10.py",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa 10\\programa_10.py",
+              "RelativeToolTip": "..\\programa 10\\programa_10.py",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-17T03:51:01.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "programa 10.pyproj",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa 10\\programa 10.pyproj",
+              "RelativeDocumentMoniker": "..\\programa 10\\programa 10.pyproj",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa 10\\programa 10.pyproj",
+              "RelativeToolTip": "..\\programa 10\\programa 10.pyproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002460|",
+              "WhenOpened": "2025-09-17T03:50:57.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "repasoexmn3.py",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexmn3\\repasoexmn3.py",
+              "RelativeDocumentMoniker": "..\\repasoexmn3\\repasoexmn3.py",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexmn3\\repasoexmn3.py",
+              "RelativeToolTip": "..\\repasoexmn3\\repasoexmn3.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-17T03:50:12.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "repasoexm2.py",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexm2\\repasoexm2.py",
+              "RelativeDocumentMoniker": "..\\repasoexm2\\repasoexm2.py",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexm2\\repasoexm2.py",
+              "RelativeToolTip": "..\\repasoexm2\\repasoexm2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-17T03:49:19.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "repasoexmn.py",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexmn\\repasoexmn.py",
+              "RelativeDocumentMoniker": "..\\repasoexmn\\repasoexmn.py",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\repasoexmn\\repasoexmn.py",
+              "RelativeToolTip": "..\\repasoexmn\\repasoexmn.py",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-17T03:48:00.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "programa8.py",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa8\\programa8.py",
+              "RelativeDocumentMoniker": "..\\programa8\\programa8.py",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa8\\programa8.py",
+              "RelativeToolTip": "..\\programa8\\programa8.py",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-17T03:44:59.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "programa7.py",
+              "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa7\\programa7.py",
+              "RelativeDocumentMoniker": "..\\programa7\\programa7.py",
+              "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa7\\programa7.py",
+              "RelativeToolTip": "..\\programa7\\programa7.py",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-17T03:43:35.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "clase6.py",
               "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\clase6\\clase6.py",
               "RelativeDocumentMoniker": "..\\clase6\\clase6.py",
@@ -40,12 +152,11 @@
               "RelativeToolTip": "..\\clase6\\clase6.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2025-09-01T18:58:29.806Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T18:58:29.806Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "clase6.sln",
               "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\clase6\\clase6.sln",
               "RelativeDocumentMoniker": "..\\clase6\\clase6.sln",
@@ -53,18 +164,17 @@
               "RelativeToolTip": "..\\clase6\\clase6.sln",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002855|",
-              "WhenOpened": "2025-09-01T18:58:26.29Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T18:58:26.29Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
               "Title": "programa6.py",
               "DocumentMoniker": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa6\\programa6.py",
               "RelativeDocumentMoniker": "programa6.py",
               "ToolTip": "C:\\Users\\yahir\\OneDrive\\Escritorio\\praticasparcial1estructuradedatos\\programa6\\programa6.py",
               "RelativeToolTip": "programa6.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
               "WhenOpened": "2025-09-01T18:50:34.499Z",
               "EditorCaption": ""
